@@ -1,6 +1,8 @@
 # URL to Markdown with Crawl4AI and Render
 
 Convert any webpage to clean, LLM-friendly markdown. Powered by [Crawl4AI](https://github.com/unclecode/crawl4ai).
+
+
 ## Overview
 
 LLMs work best with clean text, but the web is full of messy HTML, navigation menus, ads, and JavaScript-rendered content. This template gives you a simple API that crawls any URL—including pages that require JavaScript to load—and converts the content into clean markdown ready to feed into GPT-4, Claude, or any other model.
